@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "whippa snippa",
+  "version": "0.3.1",
+  "description": "Snip any part of the web app you are building, say what should change, and hand the batch to your coding agent.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "whippa snippa (Alt+S)",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "http://*.localhost/*", "http://0.0.0.0/*"],
+      "js": ["probe.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "http://*.localhost/*", "http://0.0.0.0/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

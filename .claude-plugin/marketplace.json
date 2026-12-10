@@ -1,0 +1,12 @@
+{
+  "name": "whippa-snippa",
+  "description": "whippa snippa: snip your running web app in Chrome, say what should change, and Claude Code makes the changes.",
+  "owner": { "name": "Oliver Darwin", "url": "https://github.com/oliverdarwin" },
+  "plugins": [
+    {
+      "name": "whippa-snippa",
+      "source": "./plugin",
+      "description": "Snip parts of the web app you are building in Chrome, say what should change, and have Claude Code make the changes."
+    }
+  ]
+}

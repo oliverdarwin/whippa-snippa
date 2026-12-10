@@ -1,0 +1,9 @@
+{
+  "name": "whippa-snippa",
+  "description": "Snip parts of the web app you are building in Chrome, say what should change, and have Claude Code make the changes.",
+  "version": "0.3.1",
+  "author": { "name": "Oliver Darwin", "url": "https://github.com/oliverdarwin" },
+  "homepage": "https://github.com/oliverdarwin/whippa-snippa",
+  "repository": "https://github.com/oliverdarwin/whippa-snippa",
+  "license": "MIT"
+}
